@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#163e36">
+  <meta name="description" data-description="intro">
+  <title data-text="pageTitle"></title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div id="guide" hidden>
+    <a class="skip" href="#main" data-text="skip"></a>
+    <header class="masthead" id="top">
+      <div class="wrap masthead-inner">
+        <a href="#top" class="wordmark"><span class="compass" aria-hidden="true"></span><span data-text="brand"></span></a>
+        <nav class="navigation" data-label="navLabel"><a href="#route" data-text="navRoute"></a><a href="#notes" data-text="navNotes"></a></nav>
+        <div class="language-switch" id="languages" role="group" data-label="languageLabel"></div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="hero wrap" aria-labelledby="title">
+        <div class="hero-copy">
+          <p class="location"><span class="location-pin" aria-hidden="true"></span><span data-text="location"></span></p>
+          <h1 id="title"><span data-text="titleLead"></span> <em data-text="titleAccent"></em></h1>
+          <p class="intro" data-text="intro"></p>
+          <a href="#route" class="primary-link" data-text="explore"></a>
+        </div>
+        <figure class="hero-photo">
+          <img src="assets/old-city-lane.webp" width="1260" height="840" fetchpriority="high" alt="" data-alt="heroAlt">
+          <figcaption data-text="caption"></figcaption>
+        </figure>
+      </section>
+      <section class="wrap route-section" id="route" tabindex="-1" aria-labelledby="route-title">
+        <div class="section-heading"><h2 id="route-title" data-text="routeHeading"></h2><p data-text="routeMeta"></p></div>
+        <ol class="stops">
+          <li>
+            <article class="stop">
+              <img src="assets/old-city-rooftops.webp" width="760" height="505" alt="" data-alt="oldAlt" loading="lazy">
+              <p class="stop-index" data-text="stopOne"></p><h3 data-text="oldHeading"></h3><p class="stop-body" data-text="oldBody"></p>
+              <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Double+Gates+Baku+Azerbaijan" data-text="oldMap"></a>
+            </article>
+          </li>
+          <li>
+            <article class="stop">
+              <img src="assets/maiden-tower.webp" width="760" height="438" alt="" data-alt="towerAlt" loading="lazy">
+              <p class="stop-index" data-text="stopTwo"></p><h3 data-text="towerHeading"></h3><p class="stop-body" data-text="towerBody"></p>
+              <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Maiden+Tower+Baku+Azerbaijan" data-text="towerMap"></a>
+            </article>
+          </li>
+          <li>
+            <article class="stop">
+              <img src="assets/seaside-boulevard.webp" width="760" height="502" alt="" data-alt="seaAlt" loading="lazy">
+              <p class="stop-index" data-text="stopThree"></p><h3 data-text="seaHeading"></h3><p class="stop-body" data-text="seaBody"></p>
+              <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Baku+Boulevard+Baku+Azerbaijan" data-text="seaMap"></a>
+            </article>
+          </li>
+        </ol>
+      </section>
+      <aside class="wrap notes" id="notes" tabindex="-1" aria-labelledby="notes-title">
+        <h2 id="notes-title" data-text="notesHeading"></h2>
+        <div><h3 data-text="gatesHeading"></h3><p data-text="gatesNote"></p></div>
+        <div><h3 data-text="windHeading"></h3><p data-text="windNote"></p></div>
+      </aside>
+    </main>
+    <footer class="wrap footer">
+      <details>
+        <summary data-text="creditsHeading"></summary>
+        <div class="credits">
+          <div><h3 data-text="photosHeading"></h3>
+            <ul>
+              <li><a href="https://commons.wikimedia.org/wiki/File:İçərişəhər_1.jpg" data-text="laneCredit"></a> <span data-text="publicDomain"></span></li>
+              <li><a href="https://commons.wikimedia.org/wiki/File:View_From_Maidens_Tower_(221090097).jpeg" data-text="roofCredit"></a> <a href="https://creativecommons.org/licenses/by/3.0/" data-text="by3"></a></li>
+              <li><a href="https://commons.wikimedia.org/wiki/File:Torre_de_la_Doncella,_Baku,_Azerbaiyán,_2016-09-26,_DD_212-214_HDR.jpg" data-text="towerCredit"></a> <a href="https://creativecommons.org/licenses/by-sa/4.0/" data-text="bySa4"></a></li>
+              <li><a href="https://commons.wikimedia.org/wiki/File:Baku_Seaside_Bulevard.JPG" data-text="seaCredit"></a> <a href="https://creativecommons.org/licenses/by-sa/3.0/" data-text="bySa3"></a></li>
+            </ul><p data-text="photoChanges"></p>
+          </div>
+          <div><h3 data-text="sourcesHeading"></h3><ul>
+            <li><a href="https://icherisheher.gov.az/en/faq" data-text="reserveSource"></a></li>
+            <li><a href="https://azerbaijan.travel/explore-bakus-old-city" data-text="citySource"></a></li>
+            <li><a href="https://azerbaijan.travel/feel-bakus-mediterranean-atmosphere-stroll-along-the-boulevard-19909" data-text="seaSource"></a></li>
+          </ul></div>
+        </div>
+      </details>
+      <a href="#top" class="to-top" data-text="backTop"></a>
+    </footer>
+  </div>
+  <div id="load-error" class="load-error" role="alert" hidden><output></output> <a href="">⟳</a></div>
+</body>
+</html>
